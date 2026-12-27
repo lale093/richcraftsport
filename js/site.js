@@ -55,10 +55,88 @@
     { work: 'spc-white', name: 'SPC School สีขาว', tags: 'real school collar' },
     { work: 'taikubta', name: 'ใต้กับต๊ะ ร้านผลไม้', tags: 'real group round' },
     { work: 'spc-purple', name: 'SPC School สีม่วง', tags: 'real school collar' },
-    { photo: 'col-retro', name: 'Retro Club รหัส K12', tags: 'collection' },
-    { photo: 'col-hoops', name: 'The Hoops รหัส K11', tags: 'collection' },
-    { photo: 'col-moto-v44', name: 'Moto Jersey รหัส V44', tags: 'collection' },
-    { photo: 'col-moto-kk01', name: 'Moto Jersey รหัส KK01', tags: 'collection' },
+    { photo: 'col-01l', name: 'ลาย 01-L', tags: 'collection round' },
+    { photo: 'col-l01', name: 'ลาย L-01', tags: 'collection collar' },
+    { photo: 'col-rc01', name: 'รหัส RC01', tags: 'collection round' },
+    { photo: 'col-01', name: 'ลาย 01', tags: 'collection collar' },
+    { photo: 'col-k06', name: 'รหัส K06', tags: 'collection collar' },
+    { photo: 'col-kk01', name: 'Moto Jersey รหัส KK01', tags: 'collection round' },
+    { photo: 'col-km15', name: 'Bangkok รหัส KM15', tags: 'collection collar' },
+    { photo: 'col-pl16', name: 'Pastel รหัส PL16', tags: 'collection collar' },
+    { photo: 'col-polo01', name: 'Polo 01', tags: 'collection collar' },
+    { photo: 'col-v46', name: 'รหัส V46', tags: 'collection collar' },
+    { photo: 'col-trapezoid', name: 'คอปกคางหมู', tags: 'collection' },
+    { photo: 'col-h16', name: 'รหัส H16', tags: 'collection collar' },
+    { photo: 'col-bb01', name: 'เบสบอล รหัส BB01', tags: 'collection' },
+    { photo: 'col-02l', name: 'ลาย 02-L', tags: 'collection round' },
+    { photo: 'col-l02', name: 'ลาย L-02', tags: 'collection' },
+    { photo: 'col-rc-sky', name: 'Rich Craft สีฟ้า', tags: 'collection' },
+    { photo: 'col-02', name: 'ลาย 02', tags: 'collection collar' },
+    { photo: 'col-k07', name: 'รหัส K07', tags: 'collection collar' },
+    { photo: 'col-pl17', name: 'Pastel รหัส PL17', tags: 'collection collar' },
+    { photo: 'col-polo02', name: 'Polo 02', tags: 'collection collar' },
+    { photo: 'col-v44', name: 'รหัส V44', tags: 'collection collar' },
+    { photo: 'col-h17', name: 'รหัส H17', tags: 'collection collar' },
+    { photo: 'col-bb02', name: 'เบสบอล รหัส BB02', tags: 'collection' },
+    { photo: 'col-03l', name: 'ลาย 03-L', tags: 'collection round' },
+    { photo: 'col-l03', name: 'ลาย L-03', tags: 'collection' },
+    { photo: 'col-rc-pink', name: 'Rich Craft สีชมพูดำ', tags: 'collection' },
+    { photo: 'col-03', name: 'ลาย 03', tags: 'collection collar' },
+    { photo: 'col-k08', name: 'รหัส K08', tags: 'collection collar' },
+    { photo: 'col-pl18', name: 'Pastel รหัส PL18', tags: 'collection collar' },
+    { photo: 'col-polo03', name: 'Polo 03', tags: 'collection collar' },
+    { photo: 'col-v47', name: 'รหัส V47', tags: 'collection collar' },
+    { photo: 'col-h18', name: 'รหัส H18', tags: 'collection collar' },
+    { photo: 'col-bb03', name: 'เบสบอล รหัส BB03', tags: 'collection' },
+    { photo: 'col-04l', name: 'ลาย 04-L', tags: 'collection round' },
+    { photo: 'col-l04', name: 'ลาย L-04', tags: 'collection' },
+    { photo: 'col-rc-white', name: 'RCDESIGN สีขาวดำ', tags: 'collection' },
+    { photo: 'col-04', name: 'ลาย 04', tags: 'collection collar' },
+    { photo: 'col-k09', name: 'รหัส K09', tags: 'collection collar' },
+    { photo: 'col-pl19', name: 'Pastel รหัส PL19', tags: 'collection collar' },
+    { photo: 'col-polo04', name: 'Polo 04', tags: 'collection collar' },
+    { photo: 'col-h19', name: 'รหัส H19', tags: 'collection collar' },
+    { photo: 'col-06l', name: 'ลาย 06-L', tags: 'collection round' },
+    { photo: 'col-l05', name: 'ลาย L-05', tags: 'collection' },
+    { photo: 'col-05', name: 'ลาย 05', tags: 'collection collar' },
+    { photo: 'col-k10', name: 'รหัส K10', tags: 'collection collar' },
+    { photo: 'col-pl20', name: 'Pastel รหัส PL20', tags: 'collection collar' },
+    { photo: 'col-polo05', name: 'Polo 05', tags: 'collection collar' },
+    { photo: 'col-h20', name: 'รหัส H20', tags: 'collection collar' },
+    { photo: 'col-07l', name: 'ลาย 07-L', tags: 'collection round' },
+    { photo: 'col-06', name: 'ลาย 06', tags: 'collection collar' },
+    { photo: 'col-k11', name: 'รหัส K11', tags: 'collection collar' },
+    { photo: 'col-polo06', name: 'Polo 06', tags: 'collection collar' },
+    { photo: 'col-h21', name: 'รหัส H21', tags: 'collection collar' },
+    { photo: 'col-09l', name: 'ลาย 09-L', tags: 'collection round' },
+    { photo: 'col-07', name: 'ลาย 07', tags: 'collection collar' },
+    { photo: 'col-k12', name: 'รหัส K12', tags: 'collection collar' },
+    { photo: 'col-polo07', name: 'Polo 07', tags: 'collection collar' },
+    { photo: 'col-h22', name: 'รหัส H22', tags: 'collection collar' },
+    { photo: 'col-08', name: 'ลาย 08', tags: 'collection collar' },
+    { photo: 'col-k13', name: 'รหัส K13', tags: 'collection collar' },
+    { photo: 'col-polo08', name: 'Polo 08', tags: 'collection collar' },
+    { photo: 'col-h23', name: 'รหัส H23', tags: 'collection collar' },
+    { photo: 'col-09', name: 'ลาย 09', tags: 'collection collar' },
+    { photo: 'col-k14', name: 'รหัส K14', tags: 'collection collar' },
+    { photo: 'col-polo09', name: 'Polo 09', tags: 'collection collar' },
+    { photo: 'col-h24', name: 'รหัส H24', tags: 'collection collar' },
+    { photo: 'col-10', name: 'ลาย 10', tags: 'collection collar' },
+    { photo: 'col-polo10', name: 'Polo 10', tags: 'collection collar' },
+    { photo: 'col-h26', name: 'รหัส H26', tags: 'collection collar' },
+    { photo: 'col-11', name: 'ลาย 11', tags: 'collection collar' },
+    { photo: 'col-polo11', name: 'Polo 11', tags: 'collection collar' },
+    { photo: 'col-h27', name: 'รหัส H27', tags: 'collection collar' },
+    { photo: 'col-12', name: 'ลาย 12', tags: 'collection collar' },
+    { photo: 'col-polo12', name: 'Polo 12', tags: 'collection collar' },
+    { photo: 'col-13', name: 'ลาย 13', tags: 'collection collar' },
+    { photo: 'col-polo21', name: 'Polo พาสเทล 21', tags: 'collection collar' },
+    { photo: 'col-14', name: 'ลาย 14', tags: 'collection collar' },
+    { photo: 'col-polo22', name: 'Polo พาสเทล 22', tags: 'collection collar' },
+    { photo: 'col-15', name: 'ลาย 15', tags: 'collection collar' },
+    { photo: 'col-polo23', name: 'Polo พาสเทล 23', tags: 'collection collar' },
+    { photo: 'col-polo24', name: 'Polo พาสเทล 24', tags: 'collection collar' },
+    { photo: 'col-polo25', name: 'Polo พาสเทล 25', tags: 'collection collar' },
   ];
   const FABRICS = [ // [รูปใน images, ชื่อผ้า, คำอธิบาย]
     ['fabric-micro', 'ผ้าไมโครเรียบ', 'ผิวเรียบเนียน ไม่มีลายนูนหรือรูบนผืนผ้า'],
@@ -81,11 +159,21 @@
   if (gallery) { // data-base = หมวดที่หน้านี้แสดง, data-chips = ปุ่มกรอง
     const chips = $('.chips'), view = $('#view'), opts = gallery.dataset.chips.split(' ').filter(Boolean);
     const all = SHOW.filter(d => has(d, gallery.dataset.base));
+    const STEP = 24; // จำนวนที่แสดงต่อครั้งเมื่อหมวดมีแบบเยอะ
+    const more = document.createElement('button'); more.type = 'button'; more.className = 'btn line more'; gallery.after(more);
     let list = all, at = 0;
+    const card = (d, i) => `<button class="item" type="button" data-i="${i}">${art(d)}<b>${d.name}</b></button>`;
+    const add = () => { // ต่อท้ายการ์ดชุดถัดไป
+      const from = gallery.children.length, to = list.length - from <= STEP * 1.5 ? list.length : from + STEP;
+      gallery.insertAdjacentHTML('beforeend', list.slice(from, to).map((d, i) => card(d, from + i)).join(''));
+      more.hidden = to >= list.length; more.textContent = `ดูเพิ่ม (เหลือ ${list.length - to} แบบ)`;
+      return gallery.children[from];
+    };
+    more.onclick = () => add()?.focus({ preventScroll: true });
     const filter = cat => {
       list = all.filter(d => has(d, cat));
       $$('button', chips).forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === cat));
-      gallery.innerHTML = list.map((d, i) => `<button class="item" type="button" data-i="${i}">${art(d)}<b>${d.name}</b></button>`).join('');
+      gallery.innerHTML = ''; add();
       $('.count').textContent = `${list.length} แบบ`;
     };
     // เปิดหมวดจากลิงก์ได้ เช่น shirts.html#school
