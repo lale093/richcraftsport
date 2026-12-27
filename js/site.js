@@ -6,27 +6,55 @@
 
   /* ---------- ข้อมูลที่แก้ได้ ---------- */
   // รูปอยู่ในโฟลเดอร์ images: file ใช้คู่ <file>-front.webp กับ <file>-back.webp ส่วน photo ใช้ <photo>.webp
+  // work = ภาพงานจริง ใช้คู่ work-<ชื่อ>.webp (ด้านหน้า) กับ work-<ชื่อ>-back.webp (ด้านหลัง) ขนาด 720x900
   // tags ต้องตรงกับชื่อหมวดใน CATS (real = หน้าผลงานจริง, collar = หน้าเสื้อคอปก), tint คือสีไล่ด้านล่างของการ์ด
   const CATS = { '': 'ทั้งหมด', real: 'งานจริง', football: 'ทีมฟุตบอล', school: 'โรงเรียน / กีฬาสี', group: 'เสื้อกลุ่ม / สตาฟฟ์', collar: 'คอปก', round: 'คอกลม / คอวี', collection: 'ลายของร้าน' };
   const SHOW = [
     { file: 'dragons', name: 'Green Dragons', tags: 'football collar', tint: '#1f8a3b' },
-    { photo: 'work-leoclub', name: 'LEO Club', tags: 'real group collar' },
+    { work: 'leoclub', name: 'LEO Club', tags: 'real group collar' },
     { file: 'astronomy', name: 'Astronomy Club', tags: 'school collar', tint: '#3b2a86' },
-    { photo: 'work-kamonwich', name: 'Kamonwich', tags: 'real football collar' },
+    { work: 'swusmile', name: 'SWU Smile', tags: 'real school group collar' },
     { file: 'klankluay', name: 'Klankluay Sanglui', tags: 'group collar', tint: '#5fa8cf' },
-    { photo: 'work-rainbow', name: 'เสื้อทีมลายรุ้ง', tags: 'real round' },
+    { work: 'chaisiri-navy', name: 'ชัยสิริมงคล สีกรม', tags: 'real group collar' },
     { file: 'kamonwich-navy', name: 'Kamonwich', tags: 'football round', tint: '#26305f' },
-    { photo: 'work-engsto', name: 'ENG & STO', tags: 'real group round' },
+    { work: 'butter', name: 'Butter', tags: 'real group round' },
     { file: 'tessaban', name: "Ratchaphruek Games '16", tags: 'school collar', tint: '#7a2582' },
-    { photo: 'work-yuanpo', name: 'Yuanpo', tags: 'real group collar' },
+    { work: 'spc-violet', name: 'SPC School สีม่วงน้ำเงิน', tags: 'real school collar' },
     { file: 'family', name: 'Family 26', tags: 'football collar', tint: '#1d4f91' },
-    { photo: 'work-mcb', name: 'MC-B Team', tags: 'real group collar' },
+    { work: 'rainbow', name: 'เหมืองจี้ใหม่ Football Club', tags: 'real football round' },
     { file: 'ns', name: 'NS Family', tags: 'group collar', tint: '#7d9c2c' },
-    { photo: 'work-hrxexport', name: 'HR x Export', tags: 'real group round' },
+    { work: 'khonpliw', name: 'ขนปลิว Pet Salon', tags: 'real group round' },
     { file: 'pinkprincess', name: 'Pink Princess', tags: 'group collar', tint: '#d9709b' },
-    { photo: 'work-klankluay', name: 'Klankluay Sanglui', tags: 'real group collar' },
+    { work: 'kamonwich', name: 'Kamonwich Staff', tags: 'real school collar' },
     { file: 'banhuabueng', name: 'Ban Hua Bueng School', tags: 'school collar', tint: '#22408a' },
-    { photo: 'work-banhuabueng', name: 'Ban Hua Bueng School', tags: 'real school collar' },
+    { work: 'mcb', name: 'MC-B Team', tags: 'real group collar' },
+    { work: 'thanakorn', name: 'ธนกรห้องเย็น', tags: 'real group collar' },
+    { work: 'engsto', name: 'ENG & STO', tags: 'real group round' },
+    { work: 'yuanpo', name: 'Yuanpo', tags: 'real group collar' },
+    { work: 'bansuan', name: 'ตัวท็อปบ้านสวน', tags: 'real group collar' },
+    { work: 'karunsuksa-black', name: 'การุณศึกษา Family', tags: 'real school football collar' },
+    { work: 'banthungthoeng', name: 'Banthungthoeng School', tags: 'real school collar' },
+    { work: 'guidance', name: 'SWU Guidance & Counseling', tags: 'real school group collar' },
+    { work: 'klankluay', name: 'Klankluay Sanglui', tags: 'real group collar' },
+    { work: 'pakamai', name: 'Pakamai School', tags: 'real school collar' },
+    { work: 'bbl', name: 'BBL Sponsor', tags: 'real football collar' },
+    { work: 'hrxexport', name: 'HR x Export', tags: 'real group round' },
+    { work: 'pinkprincess', name: 'Pink Princess', tags: 'real group collar' },
+    { work: 'spc-lilac', name: 'SPC School สีม่วงอ่อน', tags: 'real school collar' },
+    { work: 'jombueng', name: 'ชาวดินจอมบึง', tags: 'real group collar' },
+    { work: 'kobtalingchan', name: 'กบศิษย์วัดตลิ่งชัน', tags: 'real group collar' },
+    { work: 'banhuabueng', name: 'Ban Hua Bueng School', tags: 'real school collar' },
+    { work: 'chaisiri-white', name: 'ชัยสิริมงคล สีขาว', tags: 'real group collar' },
+    { work: 'karunsuksa-blue', name: 'การุณศึกษา Coach', tags: 'real school football collar' },
+    { work: 'toshdi', name: 'ท็อชดี้ ข้าวโพดซิ่ง', tags: 'real group round' },
+    { work: 'ratchaphruek', name: "Ratchaphruek Games '16", tags: 'real school collar' },
+    { work: 'puntip', name: 'Puntip Engineering', tags: 'real group collar' },
+    { work: 'thatthong', name: 'มัธยมวัดธาตุทอง', tags: 'real school collar' },
+    { work: 'kamonwich-navy', name: 'Kamonwich เด็ก', tags: 'real school round' },
+    { work: 'ns', name: 'NS Family', tags: 'real group collar' },
+    { work: 'spc-white', name: 'SPC School สีขาว', tags: 'real school collar' },
+    { work: 'taikubta', name: 'ใต้กับต๊ะ ร้านผลไม้', tags: 'real group round' },
+    { work: 'spc-purple', name: 'SPC School สีม่วง', tags: 'real school collar' },
     { photo: 'col-retro', name: 'Retro Club รหัส K12', tags: 'collection' },
     { photo: 'col-hoops', name: 'The Hoops รหัส K11', tags: 'collection' },
     { photo: 'col-moto-v44', name: 'Moto Jersey รหัส V44', tags: 'collection' },
@@ -44,8 +72,9 @@
 
   /* ---------- แบบเสื้อ ---------- */
   const has = (d, c) => !c || d.tags.split(' ').includes(c);
-  const kind = d => has(d, 'collection') ? 'ลายของร้าน ใส่ชื่อและเบอร์ได้' : has(d, 'real') ? 'ภาพงานจริงจากร้าน' : 'แบบเสื้อ ด้านหน้าและด้านหลัง';
-  const art = d => d.photo
+  const kind = d => has(d, 'collection') ? 'ลายของร้าน ใส่ชื่อและเบอร์ได้' : has(d, 'real') ? 'ภาพงานจริงจากร้าน ด้านหน้าและด้านหลัง' : 'แบบเสื้อ ด้านหน้าและด้านหลัง';
+  const shot = (d, back) => `<img class="photo" src="images/work-${d.work}${back ? '-back' : ''}.webp" alt="เสื้อ ${d.name} ${back ? 'ด้านหลัง' : 'ด้านหน้า'}" width="720" height="900" loading="lazy" decoding="async">`;
+  const art = d => d.work ? shot(d) : d.photo
     ? `<img class="photo" src="images/${d.photo}.webp" alt="เสื้อ ${d.name}" width="760" height="760" loading="lazy" decoding="async">`
     : `<span class="duo" style="--t:${d.tint}">${['back', 'front'].map(s => `<img class="${s}" src="images/${d.file}-${s}.webp" alt="เสื้อ ${d.name} ${s === 'front' ? 'ด้านหน้า' : 'ด้านหลัง'}" loading="lazy" decoding="async">`).join('')}</span>`;
   const gallery = $('.gallery');
@@ -65,7 +94,7 @@
     chips.onclick = e => { const b = e.target.closest('button'); if (!b) return; filter(b.dataset.cat); if (gallery.getBoundingClientRect().top < 120) scrollTo(0, 0); };
     addEventListener('hashchange', fromUrl); fromUrl();
 
-    const look = i => { at = mod(i, list.length); const d = list[at]; $('.v-img', view).innerHTML = art(d); $('h3', view).textContent = d.name; $('p', view).textContent = kind(d); };
+    const look = i => { at = mod(i, list.length); const d = list[at]; const v = $('.v-img', view); v.classList.toggle('pair', !!d.work); v.innerHTML = d.work ? shot(d) + shot(d, true) : art(d); v.scrollLeft = 0; $('h3', view).textContent = d.name; $('p', view).textContent = kind(d); };
     gallery.onclick = e => { const b = e.target.closest('.item'); if (b) { look(+b.dataset.i); view.showModal(); } };
     $('.v-prev').onclick = () => look(at - 1); $('.v-next').onclick = () => look(at + 1);
     $('.x', view).onclick = () => view.close();

@@ -139,6 +139,9 @@ dialog{border:0;border-radius:14px;padding:16px;width:min(560px,94vw);max-height
 dialog::backdrop{background:#001030cc}
 .v-img{max-width:min(100%,62vh);margin:auto}
 .v-img>*{border-radius:10px}
+.gallery.big .photo,.pair .photo{aspect-ratio:4/5}
+.v-img.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:none}
+dialog:has(.pair){width:min(860px,94vw,118vh)}
 .v-row{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;margin:10px 0}
 .v-row p{font-size:14px;color:var(--mute)}
 .v-row button,.x{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy);font-size:25px;line-height:1}
@@ -245,6 +248,7 @@ footer{position:relative;z-index:1;background:var(--bg)}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:3px}
   .steps{grid-template-columns:1fr 1fr;gap:12px}.about>div{padding:24px 20px}
   .gallery,.gallery.big{grid-template-columns:1fr 1fr;gap:12px}.item b{font-size:13px}
+  .v-img.pair{grid-template-columns:86% 86%;overflow-x:auto;scroll-snap-type:x mandatory}.pair .photo{scroll-snap-align:center}
   .opts,.stage,#quote{padding:24px 20px}
   .stage #lab-shirt{width:min(100%,270px)}
   .foot{padding:26px 22px;gap:22px}.foot>div,.foot>div:first-child{padding:0}.foot>div+div{border-left:0;border-top:1px solid #ffffff38;padding-top:20px}
